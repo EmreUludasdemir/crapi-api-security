@@ -34,15 +34,17 @@ kisiX-.../
 
 ## Ortak bulgu tablosu
 
-Bulgular rapordaki 6. bölümde tek tabloda toplanıyor. 4. kişinin bulguları B1–B5; diğerleri B6'dan devam eder.
+Bulgular rapordaki 6. bölümde tek tabloda toplanıyor. 4. kişinin bulguları B1–B7; diğerleri B8'den devam eder.
 
 | # | Bulgu | Test | OWASP | Risk |
 | --- | --- | --- | --- | --- |
 | B1 | Her origin'e açık CORS (`Access-Control-Allow-Origin: *`) | T4-03 | API8 | Orta |
-| B2 | Eski `v2/check-otp` sürümü hâlâ aktif | T4-06 | API9 | Orta |
+| B2 | Eski API sürümleri aktif (`v2/check-otp`, `v2.7/login-with-token`) | T4-06 | API9 | Orta |
 | B3 | Geçersiz OTP'ye 500 hatası ve e-postanın yansıtılması | T4-06 | API8 | Düşük |
 | B4 | `Server` header'ı ve hata mesajlarıyla sürüm/altyapı sızıntısı | T4-04, T4-05 | API8 | Düşük |
 | B5 | Güvenlik header'ları servisler arasında tutarsız | T4-05 | API8 | Düşük |
+| B6 | Mailhog (`:8025`) kimlik doğrulamasız erişilebilir | T4-07 | API9, API8 | Orta |
+| B7 | `forget-password` hata mesajıyla kullanıcı varlığı ifşası | T4-07 | API8 | Düşük |
 
 ## Kaynaklar
 

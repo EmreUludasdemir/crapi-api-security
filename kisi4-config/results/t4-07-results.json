@@ -1,0 +1,153 @@
+﻿{
+    "tarih":  "2026-12-13 11:35",
+    "istekler":  [
+                     {
+                         "grup":  "A-girissiz",
+                         "method":  "POST",
+                         "url":  "/identity/api/auth/signup",
+                         "status":  400,
+                         "type":  "application/json",
+                         "body":  "{\"message\":\"Validation failed\",\"details\":\"org.springframework.validation.BeanPropertyBindingResult: 4 errors\\nField error in object \u0027signUpForm\u0027 on field \u0027numbe..."
+                     },
+                     {
+                         "grup":  "A-girissiz",
+                         "method":  "POST",
+                         "url":  "/identity/api/auth/login",
+                         "status":  400,
+                         "type":  "application/json",
+                         "body":  "{\"message\":\"Validation failed\",\"details\":\"org.springframework.validation.BeanPropertyBindingResult: 2 errors\\nField error in object \u0027loginForm\u0027 on field \u0027passwo..."
+                     },
+                     {
+                         "grup":  "A-girissiz",
+                         "method":  "POST",
+                         "url":  "/identity/api/auth/forget-password",
+                         "status":  404,
+                         "type":  "application/json",
+                         "body":  "{\"message\":\"Given Email is not registered! olmayan-kullanici@example.com\",\"status\":404}"
+                     },
+                     {
+                         "grup":  "A-girissiz",
+                         "method":  "POST",
+                         "url":  "/identity/api/auth/v4.0/user/login-with-token",
+                         "status":  400,
+                         "type":  "application/json",
+                         "body":  "{\"message\":\"Missing data. Field is null: email\",\"status\":400}"
+                     },
+                     {
+                         "grup":  "A-girissiz",
+                         "method":  "POST",
+                         "url":  "/identity/api/auth/v2.7/user/login-with-token",
+                         "status":  400,
+                         "type":  "application/json",
+                         "body":  "{\"message\":\"Validation failed\",\"details\":\"org.springframework.validation.BeanPropertyBindingResult: 2 errors\\nField error in object \u0027loginWithEmailToken\u0027 on fie..."
+                     },
+                     {
+                         "grup":  "A-girissiz",
+                         "method":  "GET",
+                         "url":  "/workshop/api/shop/return_qr_code",
+                         "status":  200,
+                         "type":  "image/png",
+                         "body":  "[gorsel, 6955 bayt]"
+                     },
+                     {
+                         "grup":  "A-girissiz",
+                         "method":  "GET",
+                         "url":  "/workshop/api/mechanic/receive_report",
+                         "status":  400,
+                         "type":  "application/json",
+                         "body":  "{\"mechanic_code\":[\"This field is required.\"],\"problem_details\":[\"This field is required.\"],\"vin\":[\"This field is required.\"]}"
+                     },
+                     {
+                         "grup":  "A-girissiz",
+                         "method":  "POST",
+                         "url":  "/workshop/api/mechanic/signup",
+                         "status":  400,
+                         "type":  "application/json",
+                         "body":  "{\"name\":[\"This field is required.\"],\"email\":[\"This field is required.\"],\"number\":[\"This field is required.\"],\"password\":[\"This field is required.\"],\"mechanic_co..."
+                     },
+                     {
+                         "grup":  "B-tokensiz",
+                         "method":  "GET",
+                         "url":  "/identity/api/v2/user/dashboard",
+                         "status":  404,
+                         "type":  "application/json",
+                         "body":  "{\"message\":\"Given Email is not registered! \",\"status\":404}"
+                     },
+                     {
+                         "grup":  "B-tokensiz",
+                         "method":  "GET",
+                         "url":  "/identity/api/v2/vehicle/vehicles",
+                         "status":  401,
+                         "type":  "application/json; charset=ISO-8859-1",
+                         "body":  "CRAPIResponse(message=Invalid Token, status=401) "
+                     },
+                     {
+                         "grup":  "B-tokensiz",
+                         "method":  "GET",
+                         "url":  "/community/api/v2/community/posts/recent",
+                         "status":  401,
+                         "type":  "application/json",
+                         "body":  "{\"error\":\"Unauthorized\"} "
+                     },
+                     {
+                         "grup":  "B-tokensiz",
+                         "method":  "GET",
+                         "url":  "/workshop/api/shop/products",
+                         "status":  401,
+                         "type":  "application/json",
+                         "body":  "{\"message\":\"JWT Token required!\"}"
+                     },
+                     {
+                         "grup":  "B-tokensiz",
+                         "method":  "GET",
+                         "url":  "/workshop/api/shop/orders/all",
+                         "status":  401,
+                         "type":  "application/json",
+                         "body":  "{\"message\":\"JWT Token required!\"}"
+                     },
+                     {
+                         "grup":  "B-tokensiz",
+                         "method":  "GET",
+                         "url":  "/workshop/api/mechanic/",
+                         "status":  401,
+                         "type":  "application/json",
+                         "body":  "{\"message\":\"JWT Token required!\"}"
+                     },
+                     {
+                         "grup":  "B-tokensiz",
+                         "method":  "GET",
+                         "url":  "/workshop/api/management/users/all",
+                         "status":  401,
+                         "type":  "application/json",
+                         "body":  "{\"message\":\"JWT Token required!\"}"
+                     },
+                     {
+                         "grup":  "C-mailhog",
+                         "method":  "GET",
+                         "url":  "http://localhost:8025/api/v2/messages?limit=1",
+                         "status":  200,
+                         "type":  "text/json",
+                         "body":  "toplam e-posta: 1 (icerik kaydedilmedi)"
+                     },
+                     {
+                         "grup":  "C-mailhog",
+                         "method":  "GET",
+                         "url":  "http://localhost:8025/",
+                         "status":  200,
+                         "type":  "text/html; charset=utf-8",
+                         "body":  "[web arayuzu]"
+                     }
+                 ],
+    "docker_portlari":  [
+                            "crapi-web|127.0.0.1:8888-\u003e80/tcp, 127.0.0.1:30080-\u003e80/tcp, 127.0.0.1:8443-\u003e443/tcp, 127.0.0.1:30443-\u003e443/tcp",
+                            "crapi-workshop|",
+                            "crapi-chatbot|5002/tcp, 5500/tcp",
+                            "crapi-community|6060/tcp",
+                            "crapi-identity|8080/tcp, 8989/tcp, 10001/tcp",
+                            "postgresdb|5432/tcp",
+                            "mongodb|27017/tcp",
+                            "mailhog|127.0.0.1:8025-\u003e8025/tcp",
+                            "chromadb|8000/tcp",
+                            "api.mypremiumdealership.com|443/tcp"
+                        ]
+}
