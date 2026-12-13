@@ -1,0 +1,8 @@
+# Gizli bilgiler
+*.env
+*account*.txt
+*.postman_environment.json.local
+# Sistem dosyalarý
+Thumbs.db
+desktop.ini
+.DS_Store

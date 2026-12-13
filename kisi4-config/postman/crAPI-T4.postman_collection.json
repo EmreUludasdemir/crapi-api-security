@@ -1,0 +1,1177 @@
+{
+  "info": {
+    "name": "crAPI - T4 Endpoint Exposure & Configuration",
+    "description": "5.4 bolumunun testleri. Once '00 - Login' calistirilir; token otomatik kaydedilir. Yalnizca yerel crAPI (localhost) icin.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "00 - Login (token al)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "console.log('00 - Login (token al)', pm.response.code, pm.response.headers.toObject());",
+              "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });",
+              "var j = pm.response.json(); if (j.token) { pm.collectionVariables.set('token', j.token); }",
+              "pm.test('Token alindi', function(){ pm.expect(j.token).to.be.a('string'); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/identity/api/auth/login",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "identity",
+            "api",
+            "auth",
+            "login"
+          ]
+        },
+        "description": "Environment'taki email/password ile giris yapar, token'i collection degiskenine yazar.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"{{email}}\",\n  \"password\": \"{{password}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "T4-01 Dokumantasyon erisimi",
+      "description": "Giris yapmadan API dokumantasyonu yollarinin acik olup olmadigini kontrol eder. 200 donen yol bulgu olarak kaydedilir.",
+      "item": [
+        {
+          "name": "T4-01a GET /swagger-ui.html",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-01a GET /swagger-ui.html', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/swagger-ui.html",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "swagger-ui.html"
+              ]
+            },
+            "description": ""
+          }
+        },
+        {
+          "name": "T4-01b GET /v3/api-docs",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-01b GET /v3/api-docs', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/v3/api-docs",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "v3",
+                "api-docs"
+              ]
+            },
+            "description": ""
+          }
+        },
+        {
+          "name": "T4-01c GET /identity/swagger-ui.html",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-01c GET /identity/swagger-ui.html', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/identity/swagger-ui.html",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "identity",
+                "swagger-ui.html"
+              ]
+            },
+            "description": ""
+          }
+        },
+        {
+          "name": "T4-01d GET /identity/v3/api-docs",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-01d GET /identity/v3/api-docs', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/identity/v3/api-docs",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "identity",
+                "v3",
+                "api-docs"
+              ]
+            },
+            "description": ""
+          }
+        },
+        {
+          "name": "T4-01e GET /workshop/api/docs",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-01e GET /workshop/api/docs', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/workshop/api/docs",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "workshop",
+                "api",
+                "docs"
+              ]
+            },
+            "description": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "T4-02 HTTP metodlari",
+      "description": "Dokumanda tanimli olmayan metodlarin nasil karsilandigini gorur. Govdesiz, yan etkisiz istekler.",
+      "item": [
+        {
+          "name": "T4-02a OPTIONS dashboard",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-02a OPTIONS dashboard', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });",
+                  "console.log('Allow:', pm.response.headers.get('Allow'));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "OPTIONS",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/identity/api/v2/user/dashboard",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "identity",
+                "api",
+                "v2",
+                "user",
+                "dashboard"
+              ]
+            },
+            "description": ""
+          }
+        },
+        {
+          "name": "T4-02b OPTIONS products",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-02b OPTIONS products', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });",
+                  "console.log('Allow:', pm.response.headers.get('Allow'));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "OPTIONS",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/workshop/api/shop/products",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "workshop",
+                "api",
+                "shop",
+                "products"
+              ]
+            },
+            "description": ""
+          }
+        },
+        {
+          "name": "T4-02c PATCH dashboard (dokumanda yok)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-02c PATCH dashboard (dokumanda yok)', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });",
+                  "pm.test('Beklenen: 405 Method Not Allowed', function(){ pm.expect(pm.response.code).to.eql(405); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/identity/api/v2/user/dashboard",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "identity",
+                "api",
+                "v2",
+                "user",
+                "dashboard"
+              ]
+            },
+            "description": ""
+          }
+        },
+        {
+          "name": "T4-02d PATCH products (dokumanda yok)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-02d PATCH products (dokumanda yok)', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });",
+                  "pm.test('Beklenen: 405 Method Not Allowed', function(){ pm.expect(pm.response.code).to.eql(405); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/workshop/api/shop/products",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "workshop",
+                "api",
+                "shop",
+                "products"
+              ]
+            },
+            "description": ""
+          }
+        },
+        {
+          "name": "T4-02e HEAD recent posts",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-02e HEAD recent posts', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "HEAD",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/community/api/v2/community/posts/recent",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "community",
+                "api",
+                "v2",
+                "community",
+                "posts",
+                "recent"
+              ]
+            },
+            "description": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "T4-03 CORS",
+      "description": "Istege yabanci bir Origin ekler ve CORS header'larini kaydeder.",
+      "item": [
+        {
+          "name": "T4-03a GET dashboard + Origin",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-03a GET dashboard + Origin', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });",
+                  "var a = pm.response.headers.get('Access-Control-Allow-Origin');",
+                  "var c = pm.response.headers.get('Access-Control-Allow-Credentials');",
+                  "console.log('ACAO:', a, 'ACAC:', c);",
+                  "pm.test('Beklenen: yabanci origin yansitilmiyor ve * degil', function(){ pm.expect(a === 'https://evil.example' || a === '*').to.be.false; });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Origin",
+                "value": "https://evil.example"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/identity/api/v2/user/dashboard",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "identity",
+                "api",
+                "v2",
+                "user",
+                "dashboard"
+              ]
+            },
+            "description": ""
+          }
+        },
+        {
+          "name": "T4-03b GET products + Origin",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-03b GET products + Origin', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });",
+                  "var a = pm.response.headers.get('Access-Control-Allow-Origin');",
+                  "var c = pm.response.headers.get('Access-Control-Allow-Credentials');",
+                  "console.log('ACAO:', a, 'ACAC:', c);",
+                  "pm.test('Beklenen: yabanci origin yansitilmiyor ve * degil', function(){ pm.expect(a === 'https://evil.example' || a === '*').to.be.false; });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Origin",
+                "value": "https://evil.example"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/workshop/api/shop/products",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "workshop",
+                "api",
+                "shop",
+                "products"
+              ]
+            },
+            "description": ""
+          }
+        },
+        {
+          "name": "T4-03c GET recent posts + Origin",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-03c GET recent posts + Origin', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });",
+                  "var a = pm.response.headers.get('Access-Control-Allow-Origin');",
+                  "var c = pm.response.headers.get('Access-Control-Allow-Credentials');",
+                  "console.log('ACAO:', a, 'ACAC:', c);",
+                  "pm.test('Beklenen: yabanci origin yansitilmiyor ve * degil', function(){ pm.expect(a === 'https://evil.example' || a === '*').to.be.false; });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Origin",
+                "value": "https://evil.example"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/community/api/v2/community/posts/recent",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "community",
+                "api",
+                "v2",
+                "community",
+                "posts",
+                "recent"
+              ]
+            },
+            "description": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "T4-04 Hata mesajlari",
+      "description": "Olmayan yol ve bozuk JSON ile hata yanitinda ic bilgi sizip sizmadigina bakar.",
+      "item": [
+        {
+          "name": "T4-04a identity olmayan yol",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-04a identity olmayan yol', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });",
+                  "var b = pm.response.text();",
+                  "pm.test('Beklenen: stack trace / framework / dosya yolu yok', function(){ pm.expect(b).to.not.match(/Exception|at [a-z]+\\.[a-z]+\\.|Traceback|\\.java|\\.py\\b|SQL|stack/i); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/identity/api/v2/user/bu-yol-yok",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "identity",
+                "api",
+                "v2",
+                "user",
+                "bu-yol-yok"
+              ]
+            },
+            "description": ""
+          }
+        },
+        {
+          "name": "T4-04b workshop olmayan yol",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-04b workshop olmayan yol', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });",
+                  "var b = pm.response.text();",
+                  "pm.test('Beklenen: stack trace / framework / dosya yolu yok', function(){ pm.expect(b).to.not.match(/Exception|at [a-z]+\\.[a-z]+\\.|Traceback|\\.java|\\.py\\b|SQL|stack/i); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/workshop/api/shop/bu-yol-yok",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "workshop",
+                "api",
+                "shop",
+                "bu-yol-yok"
+              ]
+            },
+            "description": ""
+          }
+        },
+        {
+          "name": "T4-04c community olmayan yol",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-04c community olmayan yol', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });",
+                  "var b = pm.response.text();",
+                  "pm.test('Beklenen: stack trace / framework / dosya yolu yok', function(){ pm.expect(b).to.not.match(/Exception|at [a-z]+\\.[a-z]+\\.|Traceback|\\.java|\\.py\\b|SQL|stack/i); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/community/api/v2/bu-yol-yok",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "community",
+                "api",
+                "v2",
+                "bu-yol-yok"
+              ]
+            },
+            "description": ""
+          }
+        },
+        {
+          "name": "T4-04d login bozuk JSON",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-04d login bozuk JSON', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });",
+                  "var b = pm.response.text();",
+                  "pm.test('Beklenen: stack trace / framework / dosya yolu yok', function(){ pm.expect(b).to.not.match(/Exception|at [a-z]+\\.[a-z]+\\.|Traceback|\\.java|\\.py\\b|SQL|stack/i); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/identity/api/auth/login",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "identity",
+                "api",
+                "auth",
+                "login"
+              ]
+            },
+            "description": "",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"email\": ",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "T4-04e products bozuk JSON",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-04e products bozuk JSON', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });",
+                  "var b = pm.response.text();",
+                  "pm.test('Beklenen: stack trace / framework / dosya yolu yok', function(){ pm.expect(b).to.not.match(/Exception|at [a-z]+\\.[a-z]+\\.|Traceback|\\.java|\\.py\\b|SQL|stack/i); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/workshop/api/shop/products",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "workshop",
+                "api",
+                "shop",
+                "products"
+              ]
+            },
+            "description": "",
+            "body": {
+              "mode": "raw",
+              "raw": "{\"name\": ",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "T4-05 Response header'lari",
+      "description": "Surum bilgisi veren ve eksik guvenlik header'larini kontrol eder.",
+      "item": [
+        {
+          "name": "T4-05a GET ana sayfa",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-05a GET ana sayfa', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });",
+                  "var h = pm.response.headers;",
+                  "pm.test('Beklenen: Server header surum icermiyor', function(){ var s = h.get('Server')||''; pm.expect(s).to.not.match(/\\d/); });",
+                  "pm.test('Beklenen: X-Powered-By yok', function(){ pm.expect(h.has('X-Powered-By')).to.be.false; });",
+                  "pm.test('Beklenen: X-Content-Type-Options var', function(){ pm.expect(h.has('X-Content-Type-Options')).to.be.true; });",
+                  "pm.test('Beklenen: Cache-Control var', function(){ pm.expect(h.has('Cache-Control')).to.be.true; });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": []
+            },
+            "description": ""
+          }
+        },
+        {
+          "name": "T4-05b GET dashboard",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-05b GET dashboard', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });",
+                  "var h = pm.response.headers;",
+                  "pm.test('Beklenen: Server header surum icermiyor', function(){ var s = h.get('Server')||''; pm.expect(s).to.not.match(/\\d/); });",
+                  "pm.test('Beklenen: X-Powered-By yok', function(){ pm.expect(h.has('X-Powered-By')).to.be.false; });",
+                  "pm.test('Beklenen: X-Content-Type-Options var', function(){ pm.expect(h.has('X-Content-Type-Options')).to.be.true; });",
+                  "pm.test('Beklenen: Cache-Control var', function(){ pm.expect(h.has('Cache-Control')).to.be.true; });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/identity/api/v2/user/dashboard",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "identity",
+                "api",
+                "v2",
+                "user",
+                "dashboard"
+              ]
+            },
+            "description": ""
+          }
+        },
+        {
+          "name": "T4-05c GET products",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-05c GET products', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });",
+                  "var h = pm.response.headers;",
+                  "pm.test('Beklenen: Server header surum icermiyor', function(){ var s = h.get('Server')||''; pm.expect(s).to.not.match(/\\d/); });",
+                  "pm.test('Beklenen: X-Powered-By yok', function(){ pm.expect(h.has('X-Powered-By')).to.be.false; });",
+                  "pm.test('Beklenen: X-Content-Type-Options var', function(){ pm.expect(h.has('X-Content-Type-Options')).to.be.true; });",
+                  "pm.test('Beklenen: Cache-Control var', function(){ pm.expect(h.has('Cache-Control')).to.be.true; });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/workshop/api/shop/products",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "workshop",
+                "api",
+                "shop",
+                "products"
+              ]
+            },
+            "description": ""
+          }
+        },
+        {
+          "name": "T4-05d GET recent posts",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-05d GET recent posts', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });",
+                  "var h = pm.response.headers;",
+                  "pm.test('Beklenen: Server header surum icermiyor', function(){ var s = h.get('Server')||''; pm.expect(s).to.not.match(/\\d/); });",
+                  "pm.test('Beklenen: X-Powered-By yok', function(){ pm.expect(h.has('X-Powered-By')).to.be.false; });",
+                  "pm.test('Beklenen: X-Content-Type-Options var', function(){ pm.expect(h.has('X-Content-Type-Options')).to.be.true; });",
+                  "pm.test('Beklenen: Cache-Control var', function(){ pm.expect(h.has('Cache-Control')).to.be.true; });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/community/api/v2/community/posts/recent",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "community",
+                "api",
+                "v2",
+                "community",
+                "posts",
+                "recent"
+              ]
+            },
+            "description": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "T4-06 Eski API surumleri",
+      "description": "Dokumanda ayni islemin eski ve yeni surumlerinin birlikte yanit verip vermedigini gorur. Her surume tek istek, kendi test hesabinin e-postasi ve gecersiz bir deger ile.",
+      "item": [
+        {
+          "name": "T4-06a check-otp v3",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-06a check-otp v3', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/identity/api/auth/v3/check-otp",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "identity",
+                "api",
+                "auth",
+                "v3",
+                "check-otp"
+              ]
+            },
+            "description": "",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{email}}\",\n  \"otp\": \"0000\",\n  \"password\": \"Gecersiz123!\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "T4-06b check-otp v2 (eski)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-06b check-otp v2 (eski)', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/identity/api/auth/v2/check-otp",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "identity",
+                "api",
+                "auth",
+                "v2",
+                "check-otp"
+              ]
+            },
+            "description": "",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{email}}\",\n  \"otp\": \"0000\",\n  \"password\": \"Gecersiz123!\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "T4-06c check-otp v1 (dokumanda yok)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-06c check-otp v1 (dokumanda yok)', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/identity/api/auth/v1/check-otp",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "identity",
+                "api",
+                "auth",
+                "v1",
+                "check-otp"
+              ]
+            },
+            "description": "",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{email}}\",\n  \"otp\": \"0000\",\n  \"password\": \"Gecersiz123!\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "T4-06d dashboard v1 (dokumanda yok)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-06d dashboard v1 (dokumanda yok)', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/identity/api/v1/user/dashboard",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "identity",
+                "api",
+                "v1",
+                "user",
+                "dashboard"
+              ]
+            },
+            "description": ""
+          }
+        },
+        {
+          "name": "T4-06e dashboard v3 (dokumanda yok)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "console.log('T4-06e dashboard v3 (dokumanda yok)', pm.response.code, pm.response.headers.toObject());",
+                  "pm.test('Status kodu kaydedildi: ' + pm.response.code, function(){ pm.expect(pm.response.code).to.be.a('number'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/identity/api/v3/user/dashboard",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "identity",
+                "api",
+                "v3",
+                "user",
+                "dashboard"
+              ]
+            },
+            "description": ""
+          }
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "token",
+      "value": ""
+    }
+  ]
+}

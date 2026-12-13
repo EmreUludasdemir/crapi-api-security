@@ -1,0 +1,727 @@
+﻿[
+    {
+        "id":  "SETUP-signup",
+        "method":  "POST",
+        "path":  "/identity/api/auth/signup",
+        "reqHeaders":  {
+
+                       },
+        "status":  200,
+        "ms":  3663,
+        "headers":  {
+                        "Transfer-Encoding":  "chunked",
+                        "Connection":  "keep-alive",
+                        "Vary":  "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+                        "X-Content-Type-Options":  "nosniff",
+                        "X-XSS-Protection":  "0",
+                        "Pragma":  "no-cache",
+                        "Strict-Transport-Security":  "max-age=31536000 ; includeSubDomains",
+                        "X-Frame-Options":  "DENY",
+                        "Cache-Control":  "no-store, must-revalidate, no-cache, max-age=0",
+                        "Date":  "Sat, 12 Dec 2026 12:55:16 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Content-Type":  "application/json",
+                        "Expires":  "0"
+                    },
+        "body":  "{\"message\":\"User registered successfully! Please Login.\",\"status\":200}"
+    },
+    {
+        "id":  "SETUP-login",
+        "method":  "POST",
+        "path":  "/identity/api/auth/login",
+        "reqHeaders":  {
+
+                       },
+        "status":  200,
+        "ms":  1009,
+        "headers":  {
+                        "Transfer-Encoding":  "chunked",
+                        "Connection":  "keep-alive",
+                        "Vary":  "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+                        "X-Content-Type-Options":  "nosniff",
+                        "X-XSS-Protection":  "0",
+                        "Pragma":  "no-cache",
+                        "Strict-Transport-Security":  "max-age=31536000 ; includeSubDomains",
+                        "X-Frame-Options":  "DENY",
+                        "Cache-Control":  "no-store, must-revalidate, no-cache, max-age=0",
+                        "Date":  "Sat, 12 Dec 2026 12:55:17 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Content-Type":  "application/json",
+                        "Expires":  "0"
+                    },
+        "body":  "[token gizlendi]"
+    },
+    {
+        "id":  "T4-01",
+        "method":  "GET",
+        "path":  "/swagger-ui.html",
+        "reqHeaders":  {
+
+                       },
+        "status":  404,
+        "ms":  25,
+        "headers":  {
+                        "Connection":  "keep-alive",
+                        "Date":  "Sat, 12 Dec 2026 12:55:17 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Content-Length":  "159",
+                        "Content-Type":  "text/html"
+                    },
+        "body":  "\u003chtml\u003e\r\n\u003chead\u003e\u003ctitle\u003e404 Not Found\u003c/title\u003e\u003c/head\u003e\r\n\u003cbody\u003e\r\n\u003ccenter\u003e\u003ch1\u003e404 Not Found\u003c/h1\u003e\u003c/center\u003e\r\n\u003chr\u003e\u003ccenter\u003eopenresty/1.27.1.2\u003c/center\u003e\r\n\u003c/body\u003e\r\n\u003c/html\u003e\r\n"
+    },
+    {
+        "id":  "T4-01",
+        "method":  "GET",
+        "path":  "/v3/api-docs",
+        "reqHeaders":  {
+
+                       },
+        "status":  404,
+        "ms":  2,
+        "headers":  {
+                        "Connection":  "keep-alive",
+                        "Date":  "Sat, 12 Dec 2026 12:55:17 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Content-Length":  "159",
+                        "Content-Type":  "text/html"
+                    },
+        "body":  "\u003chtml\u003e\r\n\u003chead\u003e\u003ctitle\u003e404 Not Found\u003c/title\u003e\u003c/head\u003e\r\n\u003cbody\u003e\r\n\u003ccenter\u003e\u003ch1\u003e404 Not Found\u003c/h1\u003e\u003c/center\u003e\r\n\u003chr\u003e\u003ccenter\u003eopenresty/1.27.1.2\u003c/center\u003e\r\n\u003c/body\u003e\r\n\u003c/html\u003e\r\n"
+    },
+    {
+        "id":  "T4-01",
+        "method":  "GET",
+        "path":  "/identity/swagger-ui.html",
+        "reqHeaders":  {
+
+                       },
+        "status":  401,
+        "ms":  23,
+        "headers":  {
+                        "Connection":  "keep-alive",
+                        "Vary":  "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+                        "X-Content-Type-Options":  "nosniff",
+                        "X-XSS-Protection":  "0",
+                        "Pragma":  "no-cache",
+                        "Strict-Transport-Security":  "max-age=31536000 ; includeSubDomains",
+                        "X-Frame-Options":  "DENY",
+                        "Cache-Control":  "no-store, must-revalidate, no-cache, max-age=0",
+                        "Date":  "Sat, 12 Dec 2026 12:55:17 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Content-Length":  "49",
+                        "Content-Type":  "application/json; charset=ISO-8859-1",
+                        "Expires":  "0"
+                    },
+        "body":  "CRAPIResponse(message=Invalid Token, status=401)\n"
+    },
+    {
+        "id":  "T4-01",
+        "method":  "GET",
+        "path":  "/identity/v3/api-docs",
+        "reqHeaders":  {
+
+                       },
+        "status":  401,
+        "ms":  14,
+        "headers":  {
+                        "Connection":  "keep-alive",
+                        "Vary":  "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+                        "X-Content-Type-Options":  "nosniff",
+                        "X-XSS-Protection":  "0",
+                        "Pragma":  "no-cache",
+                        "Strict-Transport-Security":  "max-age=31536000 ; includeSubDomains",
+                        "X-Frame-Options":  "DENY",
+                        "Cache-Control":  "no-store, must-revalidate, no-cache, max-age=0",
+                        "Date":  "Sat, 12 Dec 2026 12:55:17 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Content-Length":  "49",
+                        "Content-Type":  "application/json; charset=ISO-8859-1",
+                        "Expires":  "0"
+                    },
+        "body":  "CRAPIResponse(message=Invalid Token, status=401)\n"
+    },
+    {
+        "id":  "T4-01",
+        "method":  "GET",
+        "path":  "/workshop/api/docs",
+        "reqHeaders":  {
+
+                       },
+        "status":  404,
+        "ms":  29,
+        "headers":  {
+                        "Transfer-Encoding":  "chunked",
+                        "Connection":  "keep-alive",
+                        "Vary":  "origin",
+                        "X-Frame-Options":  "DENY",
+                        "X-Content-Type-Options":  "nosniff",
+                        "Referrer-Policy":  "same-origin",
+                        "Cross-Origin-Opener-Policy":  "same-origin",
+                        "Date":  "Sat, 12 Dec 2026 12:55:17 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Content-Type":  "text/html; charset=utf-8"
+                    },
+        "body":  "\n\u003c!doctype html\u003e\n\u003chtml lang=\"en\"\u003e\n\u003chead\u003e\n  \u003ctitle\u003eNot Found\u003c/title\u003e\n\u003c/head\u003e\n\u003cbody\u003e\n  \u003ch1\u003eNot Found\u003c/h1\u003e\u003cp\u003eThe requested resource was not found on this server.\u003c/p\u003e\n\u003c/body\u003e\n\u003c/html\u003e\n"
+    },
+    {
+        "id":  "T4-02",
+        "method":  "OPTIONS",
+        "path":  "/identity/api/v2/user/dashboard",
+        "reqHeaders":  {
+
+                       },
+        "status":  200,
+        "ms":  63,
+        "headers":  {
+                        "Connection":  "keep-alive",
+                        "Vary":  "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+                        "Accept-Patch":  "",
+                        "X-Content-Type-Options":  "nosniff",
+                        "X-XSS-Protection":  "0",
+                        "Pragma":  "no-cache",
+                        "Strict-Transport-Security":  "max-age=31536000 ; includeSubDomains",
+                        "X-Frame-Options":  "DENY",
+                        "Cache-Control":  "no-store, must-revalidate, no-cache, max-age=0",
+                        "Date":  "Sat, 12 Dec 2026 12:55:17 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Content-Length":  "0",
+                        "Allow":  "GET, HEAD, OPTIONS",
+                        "Expires":  "0"
+                    },
+        "body":  ""
+    },
+    {
+        "id":  "T4-02",
+        "method":  "OPTIONS",
+        "path":  "/workshop/api/shop/products",
+        "reqHeaders":  {
+
+                       },
+        "status":  200,
+        "ms":  15,
+        "headers":  {
+                        "Transfer-Encoding":  "chunked",
+                        "Connection":  "keep-alive",
+                        "Vary":  "origin, Cookie",
+                        "X-Frame-Options":  "DENY",
+                        "X-Content-Type-Options":  "nosniff",
+                        "Referrer-Policy":  "same-origin",
+                        "Cross-Origin-Opener-Policy":  "same-origin",
+                        "Date":  "Sat, 12 Dec 2026 12:55:17 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Allow":  "GET, POST, HEAD, OPTIONS",
+                        "Content-Type":  "application/json"
+                    },
+        "body":  "{\"name\":\"Product\",\"description\":\"Product Controller View\",\"renders\":[\"application/json\"],\"parses\":[\"application/json\",\"application/x-www-form-urlencoded\",\"multipart/form-data\"]}"
+    },
+    {
+        "id":  "T4-02",
+        "method":  "PATCH",
+        "path":  "/identity/api/v2/user/dashboard",
+        "reqHeaders":  {
+
+                       },
+        "status":  405,
+        "ms":  87,
+        "headers":  {
+                        "Transfer-Encoding":  "chunked",
+                        "Connection":  "keep-alive",
+                        "Vary":  "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+                        "X-Content-Type-Options":  "nosniff",
+                        "X-XSS-Protection":  "0",
+                        "Pragma":  "no-cache",
+                        "Strict-Transport-Security":  "max-age=31536000 ; includeSubDomains",
+                        "X-Frame-Options":  "DENY",
+                        "Cache-Control":  "no-store, must-revalidate, no-cache, max-age=0",
+                        "Date":  "Sat, 12 Dec 2026 12:55:17 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Allow":  "GET",
+                        "Content-Type":  "application/problem+json",
+                        "Expires":  "0"
+                    },
+        "body":  "{\"type\":\"about:blank\",\"title\":\"Method Not Allowed\",\"status\":405,\"detail\":\"Method \u0027PATCH\u0027 is not supported.\",\"instance\":\"/identity/api/v2/user/dashboard\"}"
+    },
+    {
+        "id":  "T4-02",
+        "method":  "PATCH",
+        "path":  "/workshop/api/shop/products",
+        "reqHeaders":  {
+
+                       },
+        "status":  405,
+        "ms":  421,
+        "headers":  {
+                        "Transfer-Encoding":  "chunked",
+                        "Connection":  "keep-alive",
+                        "Vary":  "origin, Cookie",
+                        "X-Frame-Options":  "DENY",
+                        "X-Content-Type-Options":  "nosniff",
+                        "Referrer-Policy":  "same-origin",
+                        "Cross-Origin-Opener-Policy":  "same-origin",
+                        "Date":  "Sat, 12 Dec 2026 12:55:18 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Allow":  "GET, POST, HEAD, OPTIONS",
+                        "Content-Type":  "application/json"
+                    },
+        "body":  "{\"detail\":\"Method \\\"PATCH\\\" not allowed.\"}"
+    },
+    {
+        "id":  "T4-02",
+        "method":  "HEAD",
+        "path":  "/community/api/v2/community/posts/recent",
+        "reqHeaders":  {
+
+                       },
+        "status":  405,
+        "ms":  15,
+        "headers":  {
+                        "Connection":  "keep-alive",
+                        "Date":  "Sat, 12 Dec 2026 12:55:18 GMT",
+                        "Server":  "openresty/1.27.1.2"
+                    },
+        "body":  ""
+    },
+    {
+        "id":  "T4-03",
+        "method":  "GET",
+        "path":  "/identity/api/v2/user/dashboard",
+        "reqHeaders":  {
+                           "Origin":  "https://evil.example"
+                       },
+        "status":  200,
+        "ms":  62,
+        "headers":  {
+                        "Transfer-Encoding":  "chunked",
+                        "Connection":  "keep-alive",
+                        "Vary":  "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+                        "Access-Control-Allow-Origin":  "*",
+                        "X-Content-Type-Options":  "nosniff",
+                        "X-XSS-Protection":  "0",
+                        "Pragma":  "no-cache",
+                        "Strict-Transport-Security":  "max-age=31536000 ; includeSubDomains",
+                        "X-Frame-Options":  "DENY",
+                        "Cache-Control":  "no-store, must-revalidate, no-cache, max-age=0",
+                        "Date":  "Sat, 12 Dec 2026 12:55:18 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Content-Type":  "application/json",
+                        "Expires":  "0"
+                    },
+        "body":  "{\"id\":9,\"name\":\"t4bot\",\"email\":\"t4bot807261@example.com\",\"number\":\"9032149513\",\"picture_url\":null,\"video_url\":null,\"video_name\":null,\"available_credit\":100.0,\"video_id\":0,\"role\":\"ROLE_USER\"}"
+    },
+    {
+        "id":  "T4-03",
+        "method":  "GET",
+        "path":  "/workshop/api/shop/products",
+        "reqHeaders":  {
+                           "Origin":  "https://evil.example"
+                       },
+        "status":  200,
+        "ms":  231,
+        "headers":  {
+                        "Transfer-Encoding":  "chunked",
+                        "Connection":  "keep-alive",
+                        "Vary":  "origin, Cookie",
+                        "access-control-allow-origin":  "*",
+                        "X-Frame-Options":  "DENY",
+                        "X-Content-Type-Options":  "nosniff",
+                        "Referrer-Policy":  "same-origin",
+                        "Cross-Origin-Opener-Policy":  "same-origin",
+                        "Date":  "Sat, 12 Dec 2026 12:55:18 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Allow":  "GET, POST, HEAD, OPTIONS",
+                        "Content-Type":  "application/json"
+                    },
+        "body":  "{\"products\":[{\"id\":2,\"name\":\"Wheel\",\"price\":\"10.00\",\"image_url\":\"images/wheel.svg\"},{\"id\":1,\"name\":\"Seat\",\"price\":\"10.00\",\"image_url\":\"images/seat.svg\"}],\"credit\":100.0,\"next_offset\":null,\"previous_offset\":null,\"count\":2}"
+    },
+    {
+        "id":  "T4-03",
+        "method":  "GET",
+        "path":  "/community/api/v2/community/posts/recent",
+        "reqHeaders":  {
+                           "Origin":  "https://evil.example"
+                       },
+        "status":  200,
+        "ms":  78,
+        "headers":  {
+                        "Transfer-Encoding":  "chunked",
+                        "Connection":  "keep-alive",
+                        "Access-Control-Allow-Headers":  "Accept, Content-Type, Content-Length, Accept-Encoding, X-CSRF-Token, Authorization",
+                        "Access-Control-Allow-Methods":  "POST, GET, OPTIONS, PUT, DELETE",
+                        "Access-Control-Allow-Origin":  "*",
+                        "Date":  "Sat, 12 Dec 2026 12:55:18 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Content-Type":  "application/json"
+                    },
+        "body":  "{\"posts\":[{\"id\":\"7Z94wr7yGAQonfkffx2LPS\",\"title\":\"Title 3\",\"content\":\"Hello world 3\",\"author\":{\"nickname\":\"Robot\",\"email\":\"robot001@example.com\",\"vehicleid\":\"4bae9968-ec7f-4de3-a3a0-ba1b2ab5e5e5\",\"profile_pic_url\":\"\",\"created_at\":\"2026-12-04T12:08:19.92Z\"},\"comments\":[],\"authorid\":3,\"CreatedAt\":\"2026-12-04T12:08:19.92Z\"},{\"id\":\"pEGnnTP38mtmpukKuhLRiZ\",\"title\":\"Title 2\",\"content\":\"Hello world 2\",\"author\":{\"nickname\":\"Pogba\",\"email\":\"pogba006@example.com\",\"vehicleid\":\"cd515c12-0fc1-48ae-8b61-9230b70a845b\",\"profile_pic_url\":\"\",\"created_at\":\"2026-12-04T12:08:19.916Z\"},\"comments\":[],\"authorid\":2,\"CreatedAt\":\"2026-12-04T12:08:19.916Z\"},{\"id\":\"BxFJjdpw3UiGTVMKYtR78J\",\"title\":\"Title 1\",\"content\":\"Hello world 1\",\"author\":{\"nickname\":\"Adam\",\"email\":\"adam007@example.com\",\"vehicleid\":\"f89b5f21-7829-45...[kisaltildi]"
+    },
+    {
+        "id":  "T4-03",
+        "method":  "OPTIONS",
+        "path":  "/identity/api/v2/user/dashboard",
+        "reqHeaders":  {
+                           "Access-Control-Request-Method":  "GET",
+                           "Access-Control-Request-Headers":  "authorization",
+                           "Origin":  "https://evil.example"
+                       },
+        "status":  200,
+        "ms":  12,
+        "headers":  {
+                        "Connection":  "keep-alive",
+                        "Vary":  "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+                        "Access-Control-Allow-Origin":  "*",
+                        "Access-Control-Allow-Methods":  "GET",
+                        "Access-Control-Allow-Headers":  "authorization",
+                        "Access-Control-Max-Age":  "1800",
+                        "X-Content-Type-Options":  "nosniff",
+                        "X-XSS-Protection":  "0",
+                        "Pragma":  "no-cache",
+                        "Strict-Transport-Security":  "max-age=31536000 ; includeSubDomains",
+                        "X-Frame-Options":  "DENY",
+                        "Cache-Control":  "no-store, must-revalidate, no-cache, max-age=0",
+                        "Date":  "Sat, 12 Dec 2026 12:55:18 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Content-Length":  "0",
+                        "Expires":  "0"
+                    },
+        "body":  ""
+    },
+    {
+        "id":  "T4-04",
+        "method":  "GET",
+        "path":  "/identity/api/v2/user/bu-yol-yok",
+        "reqHeaders":  {
+
+                       },
+        "status":  404,
+        "ms":  44,
+        "headers":  {
+                        "Transfer-Encoding":  "chunked",
+                        "Connection":  "keep-alive",
+                        "Vary":  "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+                        "X-Content-Type-Options":  "nosniff",
+                        "X-XSS-Protection":  "0",
+                        "Pragma":  "no-cache",
+                        "Strict-Transport-Security":  "max-age=31536000 ; includeSubDomains",
+                        "X-Frame-Options":  "DENY",
+                        "Cache-Control":  "no-store, must-revalidate, no-cache, max-age=0",
+                        "Date":  "Sat, 12 Dec 2026 12:55:18 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Content-Type":  "application/problem+json",
+                        "Expires":  "0"
+                    },
+        "body":  "{\"type\":\"about:blank\",\"title\":\"Not Found\",\"status\":404,\"detail\":\"No static resource identity/api/v2/user/bu-yol-yok.\",\"instance\":\"/identity/api/v2/user/bu-yol-yok\"}"
+    },
+    {
+        "id":  "T4-04",
+        "method":  "GET",
+        "path":  "/workshop/api/shop/bu-yol-yok",
+        "reqHeaders":  {
+
+                       },
+        "status":  404,
+        "ms":  13,
+        "headers":  {
+                        "Transfer-Encoding":  "chunked",
+                        "Connection":  "keep-alive",
+                        "Vary":  "origin",
+                        "X-Frame-Options":  "DENY",
+                        "X-Content-Type-Options":  "nosniff",
+                        "Referrer-Policy":  "same-origin",
+                        "Cross-Origin-Opener-Policy":  "same-origin",
+                        "Date":  "Sat, 12 Dec 2026 12:55:18 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Content-Type":  "text/html; charset=utf-8"
+                    },
+        "body":  "\n\u003c!doctype html\u003e\n\u003chtml lang=\"en\"\u003e\n\u003chead\u003e\n  \u003ctitle\u003eNot Found\u003c/title\u003e\n\u003c/head\u003e\n\u003cbody\u003e\n  \u003ch1\u003eNot Found\u003c/h1\u003e\u003cp\u003eThe requested resource was not found on this server.\u003c/p\u003e\n\u003c/body\u003e\n\u003c/html\u003e\n"
+    },
+    {
+        "id":  "T4-04",
+        "method":  "GET",
+        "path":  "/community/api/v2/bu-yol-yok",
+        "reqHeaders":  {
+
+                       },
+        "status":  404,
+        "ms":  5,
+        "headers":  {
+                        "Connection":  "keep-alive",
+                        "X-Content-Type-Options":  "nosniff",
+                        "Date":  "Sat, 12 Dec 2026 12:55:18 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Content-Length":  "19",
+                        "Content-Type":  "text/plain; charset=utf-8"
+                    },
+        "body":  "404 page not found\n"
+    },
+    {
+        "id":  "T4-04",
+        "method":  "POST",
+        "path":  "/identity/api/auth/login",
+        "reqHeaders":  {
+
+                       },
+        "status":  400,
+        "ms":  28,
+        "headers":  {
+                        "Transfer-Encoding":  "chunked",
+                        "Connection":  "keep-alive",
+                        "Vary":  "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+                        "X-Content-Type-Options":  "nosniff",
+                        "X-XSS-Protection":  "0",
+                        "Pragma":  "no-cache",
+                        "Strict-Transport-Security":  "max-age=31536000 ; includeSubDomains",
+                        "X-Frame-Options":  "DENY",
+                        "Cache-Control":  "no-store, must-revalidate, no-cache, max-age=0",
+                        "Date":  "Sat, 12 Dec 2026 12:55:18 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Content-Type":  "application/problem+json",
+                        "Expires":  "0"
+                    },
+        "body":  "{\"type\":\"about:blank\",\"title\":\"Bad Request\",\"status\":400,\"detail\":\"Failed to read request\",\"instance\":\"/identity/api/auth/login\"}"
+    },
+    {
+        "id":  "T4-04",
+        "method":  "POST",
+        "path":  "/workshop/api/shop/products",
+        "reqHeaders":  {
+
+                       },
+        "status":  400,
+        "ms":  92,
+        "headers":  {
+                        "Transfer-Encoding":  "chunked",
+                        "Connection":  "keep-alive",
+                        "Vary":  "origin, Cookie",
+                        "X-Frame-Options":  "DENY",
+                        "X-Content-Type-Options":  "nosniff",
+                        "Referrer-Policy":  "same-origin",
+                        "Cross-Origin-Opener-Policy":  "same-origin",
+                        "Date":  "Sat, 12 Dec 2026 12:55:18 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Allow":  "GET, POST, HEAD, OPTIONS",
+                        "Content-Type":  "application/json"
+                    },
+        "body":  "{\"detail\":\"JSON parse error - Expecting value: line 1 column 10 (char 9)\"}"
+    },
+    {
+        "id":  "T4-05",
+        "method":  "GET",
+        "path":  "/",
+        "reqHeaders":  {
+
+                       },
+        "status":  200,
+        "ms":  11,
+        "headers":  {
+                        "Connection":  "keep-alive",
+                        "Accept-Ranges":  "bytes",
+                        "Date":  "Sat, 12 Dec 2026 12:55:18 GMT",
+                        "ETag":  "\"68d18fd5-4b7\"",
+                        "Server":  "openresty/1.27.1.2",
+                        "Content-Length":  "1207",
+                        "Content-Type":  "text/html",
+                        "Last-Modified":  "Mon, 22 Sep 2025 18:05:09 GMT"
+                    },
+        "body":  "\u003c!doctype html\u003e\u003chtml lang=\"en\"\u003e\u003chead\u003e\u003cmeta charset=\"utf-8\"/\u003e\u003clink rel=\"icon\" href=\"/images/favicon.ico\"/\u003e\u003cmeta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/\u003e\u003cmeta name=\"theme-color\" content=\"#000000\"/\u003e\u003cmeta http-equiv=\"cache-control\" content=\"no-cache\"/\u003e\u003cmeta http-equiv=\"Pragma\" content=\"no-cache\"/\u003e\u003cmeta http-equiv=\"Expires\" content=\"0\"/\u003e\u003cmeta name=\"keywords\" content=\"OWASP, API, Top 10, BOLA, IDOR, BFLA, Mass Assignment, Broken Object Level Authorization, Broken Function Level Authentication, Excessive Data Exposure, SSRF, Lack of Resources \u0026 Rate Limiting\"/\u003e\u003cmeta name=\"description\" content=\"completely ridiculous API (crAPI) will help you to understand the ten most critical API security risks. crAPI is intentionally vulnerable to the OWASP API Top 10, but you’ll be able to...[kisaltildi]"
+    },
+    {
+        "id":  "T4-05",
+        "method":  "GET",
+        "path":  "/identity/api/v2/user/dashboard",
+        "reqHeaders":  {
+
+                       },
+        "status":  200,
+        "ms":  55,
+        "headers":  {
+                        "Transfer-Encoding":  "chunked",
+                        "Connection":  "keep-alive",
+                        "Vary":  "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+                        "X-Content-Type-Options":  "nosniff",
+                        "X-XSS-Protection":  "0",
+                        "Pragma":  "no-cache",
+                        "Strict-Transport-Security":  "max-age=31536000 ; includeSubDomains",
+                        "X-Frame-Options":  "DENY",
+                        "Cache-Control":  "no-store, must-revalidate, no-cache, max-age=0",
+                        "Date":  "Sat, 12 Dec 2026 12:55:18 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Content-Type":  "application/json",
+                        "Expires":  "0"
+                    },
+        "body":  "{\"id\":9,\"name\":\"t4bot\",\"email\":\"t4bot807261@example.com\",\"number\":\"9032149513\",\"picture_url\":null,\"video_url\":null,\"video_name\":null,\"available_credit\":100.0,\"video_id\":0,\"role\":\"ROLE_USER\"}"
+    },
+    {
+        "id":  "T4-05",
+        "method":  "GET",
+        "path":  "/workshop/api/shop/products",
+        "reqHeaders":  {
+
+                       },
+        "status":  200,
+        "ms":  122,
+        "headers":  {
+                        "Transfer-Encoding":  "chunked",
+                        "Connection":  "keep-alive",
+                        "Vary":  "origin, Cookie",
+                        "X-Frame-Options":  "DENY",
+                        "X-Content-Type-Options":  "nosniff",
+                        "Referrer-Policy":  "same-origin",
+                        "Cross-Origin-Opener-Policy":  "same-origin",
+                        "Date":  "Sat, 12 Dec 2026 12:55:19 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Allow":  "GET, POST, HEAD, OPTIONS",
+                        "Content-Type":  "application/json"
+                    },
+        "body":  "{\"products\":[{\"id\":2,\"name\":\"Wheel\",\"price\":\"10.00\",\"image_url\":\"images/wheel.svg\"},{\"id\":1,\"name\":\"Seat\",\"price\":\"10.00\",\"image_url\":\"images/seat.svg\"}],\"credit\":100.0,\"next_offset\":null,\"previous_offset\":null,\"count\":2}"
+    },
+    {
+        "id":  "T4-05",
+        "method":  "GET",
+        "path":  "/community/api/v2/community/posts/recent",
+        "reqHeaders":  {
+
+                       },
+        "status":  200,
+        "ms":  77,
+        "headers":  {
+                        "Transfer-Encoding":  "chunked",
+                        "Connection":  "keep-alive",
+                        "Access-Control-Allow-Headers":  "Accept, Content-Type, Content-Length, Accept-Encoding, X-CSRF-Token, Authorization",
+                        "Access-Control-Allow-Methods":  "POST, GET, OPTIONS, PUT, DELETE",
+                        "Access-Control-Allow-Origin":  "*",
+                        "Date":  "Sat, 12 Dec 2026 12:55:19 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Content-Type":  "application/json"
+                    },
+        "body":  "{\"posts\":[{\"id\":\"7Z94wr7yGAQonfkffx2LPS\",\"title\":\"Title 3\",\"content\":\"Hello world 3\",\"author\":{\"nickname\":\"Robot\",\"email\":\"robot001@example.com\",\"vehicleid\":\"4bae9968-ec7f-4de3-a3a0-ba1b2ab5e5e5\",\"profile_pic_url\":\"\",\"created_at\":\"2026-12-04T12:08:19.92Z\"},\"comments\":[],\"authorid\":3,\"CreatedAt\":\"2026-12-04T12:08:19.92Z\"},{\"id\":\"pEGnnTP38mtmpukKuhLRiZ\",\"title\":\"Title 2\",\"content\":\"Hello world 2\",\"author\":{\"nickname\":\"Pogba\",\"email\":\"pogba006@example.com\",\"vehicleid\":\"cd515c12-0fc1-48ae-8b61-9230b70a845b\",\"profile_pic_url\":\"\",\"created_at\":\"2026-12-04T12:08:19.916Z\"},\"comments\":[],\"authorid\":2,\"CreatedAt\":\"2026-12-04T12:08:19.916Z\"},{\"id\":\"BxFJjdpw3UiGTVMKYtR78J\",\"title\":\"Title 1\",\"content\":\"Hello world 1\",\"author\":{\"nickname\":\"Adam\",\"email\":\"adam007@example.com\",\"vehicleid\":\"f89b5f21-7829-45...[kisaltildi]"
+    },
+    {
+        "id":  "T4-06",
+        "method":  "POST",
+        "path":  "/identity/api/auth/v3/check-otp",
+        "reqHeaders":  {
+
+                       },
+        "status":  500,
+        "ms":  101,
+        "headers":  {
+                        "Connection":  "keep-alive",
+                        "Vary":  "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+                        "X-Content-Type-Options":  "nosniff",
+                        "X-XSS-Protection":  "0",
+                        "Pragma":  "no-cache",
+                        "Strict-Transport-Security":  "max-age=31536000 ; includeSubDomains",
+                        "X-Frame-Options":  "DENY",
+                        "Cache-Control":  "no-store, must-revalidate, no-cache, max-age=0",
+                        "Date":  "Sat, 12 Dec 2026 12:55:19 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Content-Length":  "80",
+                        "Content-Type":  "text/plain; charset=UTF-8",
+                        "Expires":  "0"
+                    },
+        "body":  "Otp was not found for parameters {OTP Details Not Found=t4bot807261@example.com}"
+    },
+    {
+        "id":  "T4-06",
+        "method":  "POST",
+        "path":  "/identity/api/auth/v2/check-otp",
+        "reqHeaders":  {
+
+                       },
+        "status":  500,
+        "ms":  222,
+        "headers":  {
+                        "Connection":  "keep-alive",
+                        "Vary":  "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+                        "X-Content-Type-Options":  "nosniff",
+                        "X-XSS-Protection":  "0",
+                        "Pragma":  "no-cache",
+                        "Strict-Transport-Security":  "max-age=31536000 ; includeSubDomains",
+                        "X-Frame-Options":  "DENY",
+                        "Cache-Control":  "no-store, must-revalidate, no-cache, max-age=0",
+                        "Date":  "Sat, 12 Dec 2026 12:55:19 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Content-Length":  "80",
+                        "Content-Type":  "text/plain; charset=UTF-8",
+                        "Expires":  "0"
+                    },
+        "body":  "Otp was not found for parameters {OTP Details Not Found=t4bot807261@example.com}"
+    },
+    {
+        "id":  "T4-06",
+        "method":  "POST",
+        "path":  "/identity/api/auth/v1/check-otp",
+        "reqHeaders":  {
+
+                       },
+        "status":  404,
+        "ms":  68,
+        "headers":  {
+                        "Transfer-Encoding":  "chunked",
+                        "Connection":  "keep-alive",
+                        "Vary":  "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+                        "X-Content-Type-Options":  "nosniff",
+                        "X-XSS-Protection":  "0",
+                        "Pragma":  "no-cache",
+                        "Strict-Transport-Security":  "max-age=31536000 ; includeSubDomains",
+                        "X-Frame-Options":  "DENY",
+                        "Cache-Control":  "no-store, must-revalidate, no-cache, max-age=0",
+                        "Date":  "Sat, 12 Dec 2026 12:55:19 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Content-Type":  "application/problem+json",
+                        "Expires":  "0"
+                    },
+        "body":  "{\"type\":\"about:blank\",\"title\":\"Not Found\",\"status\":404,\"detail\":\"No static resource identity/api/auth/v1/check-otp.\",\"instance\":\"/identity/api/auth/v1/check-otp\"}"
+    },
+    {
+        "id":  "T4-06",
+        "method":  "GET",
+        "path":  "/identity/api/v1/user/dashboard",
+        "reqHeaders":  {
+
+                       },
+        "status":  404,
+        "ms":  25,
+        "headers":  {
+                        "Transfer-Encoding":  "chunked",
+                        "Connection":  "keep-alive",
+                        "Vary":  "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+                        "X-Content-Type-Options":  "nosniff",
+                        "X-XSS-Protection":  "0",
+                        "Pragma":  "no-cache",
+                        "Strict-Transport-Security":  "max-age=31536000 ; includeSubDomains",
+                        "X-Frame-Options":  "DENY",
+                        "Cache-Control":  "no-store, must-revalidate, no-cache, max-age=0",
+                        "Date":  "Sat, 12 Dec 2026 12:55:19 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Content-Type":  "application/problem+json",
+                        "Expires":  "0"
+                    },
+        "body":  "{\"type\":\"about:blank\",\"title\":\"Not Found\",\"status\":404,\"detail\":\"No static resource identity/api/v1/user/dashboard.\",\"instance\":\"/identity/api/v1/user/dashboard\"}"
+    },
+    {
+        "id":  "T4-06",
+        "method":  "GET",
+        "path":  "/identity/api/v3/user/dashboard",
+        "reqHeaders":  {
+
+                       },
+        "status":  404,
+        "ms":  74,
+        "headers":  {
+                        "Transfer-Encoding":  "chunked",
+                        "Connection":  "keep-alive",
+                        "Vary":  "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+                        "X-Content-Type-Options":  "nosniff",
+                        "X-XSS-Protection":  "0",
+                        "Pragma":  "no-cache",
+                        "Strict-Transport-Security":  "max-age=31536000 ; includeSubDomains",
+                        "X-Frame-Options":  "DENY",
+                        "Cache-Control":  "no-store, must-revalidate, no-cache, max-age=0",
+                        "Date":  "Sat, 12 Dec 2026 12:55:19 GMT",
+                        "Server":  "openresty/1.27.1.2",
+                        "Content-Type":  "application/problem+json",
+                        "Expires":  "0"
+                    },
+        "body":  "{\"type\":\"about:blank\",\"title\":\"Not Found\",\"status\":404,\"detail\":\"No static resource identity/api/v3/user/dashboard.\",\"instance\":\"/identity/api/v3/user/dashboard\"}"
+    }
+]
